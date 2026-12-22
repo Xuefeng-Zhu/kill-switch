@@ -1,0 +1,20 @@
+modules:
+  jira:projectPage:
+    - key: kill-switch-project
+      title: Kill Switch
+      resource: main
+      layout: blank
+resources:
+  - key: main
+    path: static/dist
+permissions:
+  scopes:
+    - read:jira-work
+    - read:graph:issue:jira
+  content:
+    styles:
+      - unsafe-inline
+app:
+  id: ari:cloud:ecosystem::app/62fb070a-0a55-4de7-86e3-af42fb45e35c
+  runtime:
+    name: nodejs24.x

@@ -1,0 +1,12 @@
+node_modules/
+static/dist/
+.env*
+*.log
+.playwright/
+
+tasks/
+
+# Site-specific verification notes and downloads stay local.
+/ACCEPTANCE.md
+/evidence/
+.DS_Store
